@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pumping Power Gym 1994 – Modern Gym in Awas Vikas, Rudrapur</title>
+  <meta name="description" content="Pumping Power Gym 1994 – Rated 4.8★ by 36+ members. Modern machines, spacious infrastructure, cardio, CrossFit, aerobics, personal training & online classes in Awas Vikas, Rudrapur, Uttarakhand." />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* ===================== CSS VARIABLES ===================== */
+    :root {
+      --bg-deep: #050810;
+      --bg-dark: #090d1a;
+      --bg-card: rgba(255,255,255,0.04);
+      --accent-cyan: #00f5d4;
+      --accent-orange: #ff6b2b;
+      --accent-mid: #00c4ff;
+      --neon-glow: 0 0 20px rgba(0,245,212,0.5);
+      --orange-glow: 0 0 20px rgba(255,107,43,0.5);
+      --text-primary: #f0f4ff;
+      --text-muted: #8892a4;
+      --border-glass: rgba(255,255,255,0.08);
+      --font-display: 'Bebas Neue', sans-serif;
+      --font-heading: 'Barlow Condensed', sans-serif;
+      --font-body: 'Barlow', sans-serif;
+    }
+
+    /* ===================== RESET & BASE ===================== */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      background: var(--bg-deep);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      font-weight: 400;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    /* ===================== NOISE OVERLAY ===================== */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 9999;
+      opacity: 0.4;
+    }
+
+    /* ===================== SCROLLBAR ===================== */
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: var(--bg-deep); }
+    ::-webkit-scrollbar-thumb { background: var(--accent-cyan); border-radius: 4px; }
+
+    /* ===================== UTILITY ===================== */
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+    .section-label {
+      font-family: var(--font-heading);
+      font-size: 12px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--accent-cyan);
+      margin-bottom: 14px;
+      display: block;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-heading);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 14px 30px;
+      border-radius: 4px;
+      cursor: pointer;
+      border: none;
+      transition: all 0.25s ease;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--accent-cyan);
+      color: #050810;
+      box-shadow: var(--neon-glow);
+    }
+    .btn-primary:hover { background: #00dbbe; transform: translateY(-2px); box-shadow: 0 0 35px rgba(0,245,212,0.7); }
+    .btn-outline {
+      background: transparent;
+      color: var(--text-primary);
+      border: 1.5px solid rgba(255,255,255,0.2);
+    }
+    .btn-outline:hover { border-color: var(--accent-cyan); color: var(--accent-cyan); transform: translateY(-2px); }
+    .btn-orange {
+      background: var(--accent-orange);
+      color: #fff;
+      box-shadow: var(--orange-glow);
+    }
+    .btn-orange:hover { background: #ff5010; transform: translateY(-2px); box-shadow: 0 0 35px rgba(255,107,43,0.7); }
+
+    /* Glass card */
+    .glass-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-radius: 12px;
+    }
+
+    /* Section spacing */
+    section { padding: 100px 0; position: relative; }
+
+    /* Heading style */
+    .section-heading {
+      font-family: var(--font-display);
+      font-size: clamp(42px, 6vw, 72px);
+      line-height: 1;
+      color: var(--text-primary);
+      margin-bottom: 20px;
+    }
+    .section-heading span { color: var(--accent-cyan); }
+
+    /* ===================== HEADER / NAVBAR ===================== */
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      padding: 18px 0;
+      transition: all 0.3s ease;
+    }
+    header.scrolled {
+      background: rgba(5,8,16,0.92);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border-glass);
+      padding: 12px 0;
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .logo {
+      font-family: var(--font-display);
+      font-size: 22px;
+      letter-spacing: 2px;
+      line-height: 1.1;
+      color: var(--text-primary);
+      flex-shrink: 0;
+    }
+    .logo span { color: var(--accent-cyan); }
+    .logo small {
+      display: block;
+      font-family: var(--font-body);
+      font-size: 9px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+    nav { display: flex; align-items: center; gap: 32px; }
+    nav a {
+      font-family: var(--font-heading);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      transition: color 0.2s;
+    }
+    nav a:hover { color: var(--accent-cyan); }
+    .nav-cta { display: flex; align-items: center; gap: 12px; }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+    .hamburger span { display: block; width: 24px; height: 2px; background: var(--text-primary); transition: all 0.3s; }
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(5,8,16,0.98);
+      z-index: 999;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      backdrop-filter: blur(20px);
+    }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a {
+      font-family: var(--font-display);
+      font-size: 36px;
+      letter-spacing: 2px;
+      color: var(--text-primary);
+      transition: color 0.2s;
+    }
+    .mobile-nav a:hover { color: var(--accent-cyan); }
+    .mobile-nav-close {
+      position: absolute;
+      top: 24px; right: 24px;
+      font-size: 32px;
+      cursor: pointer;
+      color: var(--text-muted);
+    }
+
+    /* ===================== HERO SECTION ===================== */
+    #home {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 120px;
+      overflow: hidden;
+      background: var(--bg-deep);
+    }
+    .hero-bg-mesh {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 700px 600px at 80% 30%, rgba(0,196,255,0.08) 0%, transparent 70%),
+        radial-gradient(ellipse 500px 400px at 10% 70%, rgba(255,107,43,0.06) 0%, transparent 60%),
+        radial-gradient(ellipse 400px 400px at 50% 100%, rgba(0,245,212,0.05) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .hero-grid-overlay {
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+      mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
+    }
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+    .hero-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .pill {
+      font-family: var(--font-heading);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 100px;
+      border: 1px solid;
+    }
+    .pill-cyan { border-color: var(--accent-cyan); color: var(--accent-cyan); background: rgba(0,245,212,0.07); }
+    .pill-orange { border-color: var(--accent-orange); color: var(--accent-orange); background: rgba(255,107,43,0.07); }
+    .pill-white { border-color: rgba(255,255,255,0.2); color: var(--text-muted); }
+    .hero-headline {
+      font-family: var(--font-display);
+      font-size: clamp(52px, 7vw, 96px);
+      line-height: 0.95;
+      color: var(--text-primary);
+      margin-bottom: 24px;
+    }
+    .hero-headline .outline-text {
+      -webkit-text-stroke: 1.5px var(--accent-cyan);
+      color: transparent;
+    }
+    .hero-sub {
+      font-size: 16px;
+      color: var(--text-muted);
+      max-width: 480px;
+      margin-bottom: 28px;
+      line-height: 1.7;
+    }
+    .hero-bullets {
+      list-style: none;
+      margin-bottom: 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .hero-bullets li {
+      font-family: var(--font-heading);
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .hero-bullets li::before {
+      content: '';
+      width: 8px; height: 8px;
+      background: var(--accent-cyan);
+      border-radius: 2px;
+      box-shadow: var(--neon-glow);
+      flex-shrink: 0;
+    }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 14px; }
+    .hero-visual { position: relative; }
+    .gym-photo-card {
+      position: relative;
+      transform: rotate(2deg);
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid var(--accent-cyan);
+      box-shadow: 0 0 60px rgba(0,245,212,0.25), 0 40px 80px rgba(0,0,0,0.6);
+    }
+    .gym-photo-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, transparent 40%, rgba(5,8,16,0.8));
+      z-index: 1;
+    }
+    .gym-photo-placeholder {
+      width: 100%;
+      aspect-ratio: 4/3;
+      background: linear-gradient(135deg, #0d1a2e 0%, #0a1628 50%, #061220 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+    }
+    .gym-photo-placeholder .gym-icon {
+      font-size: 72px;
+      filter: drop-shadow(0 0 20px rgba(0,245,212,0.5));
+    }
+    .gym-photo-placeholder p {
+      font-family: var(--font-heading);
+      font-size: 13px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .photo-badge {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      z-index: 2;
+      background: rgba(5,8,16,0.85);
+      border: 1px solid var(--accent-cyan);
+      border-radius: 8px;
+      padding: 10px 16px;
+      backdrop-filter: blur(10px);
+    }
+    .photo-badge .rating {
+      font-family: var(--font-display);
+      font-size: 28px;
+      color: var(--accent-cyan);
+      line-height: 1;
+    }
+    .photo-badge small {
+      font-size: 11px;
+      color: var(--text-muted);
+      display: block;
+      font-family: var(--font-heading);
+      letter-spacing: 1px;
+    }
+    .floating-card {
+      position: absolute;
+      top: -20px;
+      right: -20px;
+      background: rgba(5,8,16,0.9);
+      border: 1px solid var(--accent-orange);
+      border-radius: 10px;
+      padding: 12px 16px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 30px rgba(255,107,43,0.3);
+    }
+    .floating-card p { font-family: var(--font-display); font-size: 22px; color: var(--accent-orange); line-height: 1; }
+    .floating-card small { font-size: 10px; color: var(--text-muted); letter-spacing: 2px; font-family: var(--font-heading); }
+    .hero-scroll-hint {
+      position: absolute;
+      bottom: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      animation: bounce 2s infinite;
+    }
+    .hero-scroll-hint span { font-family: var(--font-heading); font-size: 10px; letter-spacing: 3px; color: var(--text-muted); text-transform: uppercase; }
+    .scroll-arrow { width: 20px; height: 20px; border-right: 2px solid var(--accent-cyan); border-bottom: 2px solid var(--accent-cyan); transform: rotate(45deg); }
+    @keyframes bounce { 0%,100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(8px); } }
+
+    /* ===================== ABOUT SECTION ===================== */
+    #about {
+      background: var(--bg-dark);
+      position: relative;
+      overflow: hidden;
+    }
+    #about::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--accent-cyan), transparent);
+    }
+    .about-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+    .about-text p {
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+    .about-text p strong { color: var(--text-primary); }
+    .about-address {
+      margin-top: 24px;
+      padding: 16px 20px;
+      border-left: 3px solid var(--accent-cyan);
+      background: rgba(0,245,212,0.04);
+      border-radius: 0 8px 8px 0;
+    }
+    .about-address p { font-size: 14px; color: var(--text-muted); margin: 0; }
+    .about-address strong { color: var(--text-primary); }
+    .differentiators { display: flex; flex-direction: column; gap: 16px; }
+    .diff-item {
+      padding: 20px 24px;
+      border-radius: 10px;
+      border: 1px solid var(--border-glass);
+      background: var(--bg-card);
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      transition: border-color 0.3s, transform 0.3s;
+    }
+    .diff-item:hover { border-color: var(--accent-cyan); transform: translateX(6px); }
+    .diff-icon {
+      width: 44px; height: 44px;
+      border-radius: 8px;
+      background: rgba(0,245,212,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+    .diff-title { font-family: var(--font-heading); font-size: 16px; font-weight: 700; color: var(--text-primary); margin-bottom: 4px; }
+    .diff-desc { font-size: 14px; color: var(--text-muted); }
+
+    /* ===================== PROGRAMS SECTION ===================== */
+    #programs { background: var(--bg-deep); position: relative; overflow: hidden; }
+    #programs::after {
+      content: 'TRAIN';
+      position: absolute;
+      font-family: var(--font-display);
+      font-size: 300px;
+      color: rgba(255,255,255,0.02);
+      bottom: -50px;
+      right: -30px;
+      line-height: 1;
+      pointer-events: none;
+      user-select: none;
+    }
+    .programs-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 20px;
+      margin-top: 60px;
+    }
+    .prog-card {
+      padding: 28px;
+      border-radius: 12px;
+      border: 1px solid var(--border-glass);
+      background: var(--bg-card);
+      transition: all 0.35s ease;
+      position: relative;
+      overflow: hidden;
+      cursor: default;
+    }
+    .prog-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent-cyan), transparent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.35s ease;
+    }
+    .prog-card:hover { border-color: rgba(0,245,212,0.3); transform: translateY(-4px); box-shadow: 0 20px 60px rgba(0,0,0,0.4); }
+    .prog-card:hover::before { transform: scaleX(1); }
+    .prog-card.featured { background: linear-gradient(135deg, rgba(0,245,212,0.08), rgba(0,196,255,0.04)); border-color: rgba(0,245,212,0.25); }
+    .prog-card.featured-orange { background: linear-gradient(135deg, rgba(255,107,43,0.08), rgba(255,107,43,0.02)); border-color: rgba(255,107,43,0.2); }
+    .prog-card.col-4 { grid-column: span 4; }
+    .prog-card.col-6 { grid-column: span 6; }
+    .prog-card.col-8 { grid-column: span 8; }
+    .prog-icon { font-size: 36px; margin-bottom: 16px; display: block; }
+    .prog-title { font-family: var(--font-heading); font-size: 22px; font-weight: 700; color: var(--text-primary); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px; }
+    .prog-desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+    .prog-tag {
+      display: inline-block;
+      margin-top: 14px;
+      font-family: var(--font-heading);
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 100px;
+      background: rgba(0,245,212,0.1);
+      color: var(--accent-cyan);
+      border: 1px solid rgba(0,245,212,0.2);
+    }
+    .prog-tag.orange { background: rgba(255,107,43,0.1); color: var(--accent-orange); border-color: rgba(255,107,43,0.2); }
+
+    /* ===================== FACILITIES SECTION ===================== */
+    #facilities {
+      background: var(--bg-dark);
+      position: relative;
+      overflow: hidden;
+    }
+    .facilities-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .facility-list { display: flex; flex-direction: column; gap: 16px; margin-top: 40px; }
+    .facility-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 16px 20px;
+      border-radius: 10px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      transition: all 0.25s;
+    }
+    .facility-item:hover { border-color: var(--accent-cyan); transform: translateX(4px); }
+    .facility-icon { font-size: 24px; width: 48px; text-align: center; flex-shrink: 0; }
+    .facility-text strong { display: block; font-family: var(--font-heading); font-size: 15px; font-weight: 700; color: var(--text-primary); }
+    .facility-text span { font-size: 13px; color: var(--text-muted); }
+    .facilities-visual { position: relative; }
+    .facility-collage {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 200px 180px;
+      gap: 12px;
+    }
+    .collage-img {
+      border-radius: 10px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #0d1a2e, #061220);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 8px;
+      border: 1px solid var(--border-glass);
+      position: relative;
+      transition: transform 0.3s;
+    }
+    .collage-img:hover { transform: scale(1.02); }
+    .collage-img:first-child { grid-row: span 2; }
+    .collage-img span { font-size: 36px; }
+    .collage-img p { font-family: var(--font-heading); font-size: 11px; letter-spacing: 2px; color: var(--text-muted); text-transform: uppercase; text-align: center; }
+    .collage-img::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, transparent 60%, rgba(5,8,16,0.6));
+    }
+
+    /* ===================== TIMINGS SECTION ===================== */
+    #timings { background: var(--bg-deep); }
+    .timings-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .timing-card {
+      padding: 36px;
+      border-radius: 16px;
+      border: 1px solid var(--border-glass);
+      background: var(--bg-card);
+      margin-top: 30px;
+    }
+    .timing-row { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--border-glass); }
+    .timing-row:last-child { border-bottom: none; }
+    .timing-row .day { font-family: var(--font-heading); font-size: 14px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; }
+    .timing-row .time { font-family: var(--font-heading); font-size: 14px; font-weight: 700; color: var(--text-primary); }
+    .timing-row.highlight .day { color: var(--accent-cyan); }
+    .timing-row.highlight .time { color: var(--accent-cyan); }
+    .timing-stats { display: flex; flex-direction: column; gap: 20px; }
+    .stat-card {
+      padding: 24px 28px;
+      border-radius: 12px;
+      border: 1px solid var(--border-glass);
+      background: var(--bg-card);
+    }
+    .stat-label { font-family: var(--font-heading); font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 8px; }
+    .stat-value { font-family: var(--font-display); font-size: 36px; color: var(--accent-cyan); line-height: 1; }
+    .stat-sub { font-size: 13px; color: var(--text-muted); margin-top: 4px; }
+    .peak-chart { margin-top: 30px; }
+    .peak-chart h4 { font-family: var(--font-heading); font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 16px; }
+    .bars { display: flex; align-items: flex-end; gap: 8px; height: 80px; }
+    .bar-wrap { display: flex; flex-direction: column; align-items: center; gap: 6px; flex: 1; }
+    .bar {
+      width: 100%;
+      border-radius: 4px 4px 0 0;
+      background: rgba(0,245,212,0.2);
+      transition: height 0.5s ease;
+    }
+    .bar.active {
+      background: var(--accent-cyan);
+      box-shadow: 0 0 20px rgba(0,245,212,0.6);
+    }
+    .bar-label { font-family: var(--font-heading); font-size: 10px; color: var(--text-muted); letter-spacing: 1px; }
+
+    /* ===================== ONLINE CLASSES SECTION ===================== */
+    #online {
+      background: linear-gradient(135deg, #050810 0%, #080d1f 50%, #050810 100%);
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+    }
+    #online::before {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 600px; height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,245,212,0.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .online-inner { position: relative; z-index: 2; max-width: 700px; margin: 0 auto; }
+    .online-icon { font-size: 64px; margin-bottom: 24px; display: block; }
+    .online-features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 40px 0;
+      text-align: left;
+    }
+    .online-feat {
+      padding: 18px 20px;
+      border-radius: 10px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .online-feat span:first-child { font-size: 20px; }
+    .online-feat p { font-family: var(--font-heading); font-size: 14px; font-weight: 600; color: var(--text-primary); }
+
+    /* ===================== GALLERY SECTION ===================== */
+    #gallery { background: var(--bg-dark); }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: 160px;
+      gap: 12px;
+      margin-top: 50px;
+    }
+    .gallery-item {
+      border-radius: 10px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #0d1a2e, #061220);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      border: 1px solid var(--border-glass);
+      transition: all 0.3s;
+      position: relative;
+      cursor: pointer;
+    }
+    .gallery-item:hover { border-color: var(--accent-cyan); transform: scale(1.02); z-index: 2; }
+    .gallery-item:hover .gallery-overlay { opacity: 1; }
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,245,212,0.1);
+      opacity: 0;
+      transition: opacity 0.3s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .gallery-overlay span { font-size: 28px; }
+    .gallery-item.tall { grid-row: span 2; }
+    .gallery-item.wide { grid-column: span 2; }
+    .gallery-item span { font-size: 32px; }
+    .gallery-item p { font-family: var(--font-heading); font-size: 11px; letter-spacing: 2px; color: var(--text-muted); text-transform: uppercase; }
+    .gallery-caption { text-align: center; margin-top: 24px; color: var(--text-muted); font-size: 14px; }
+    .gallery-caption a { color: var(--accent-cyan); transition: opacity 0.2s; }
+    .gallery-caption a:hover { opacity: 0.7; }
+
+    /* ===================== REVIEWS SECTION ===================== */
+    #reviews { background: var(--bg-deep); }
+    .reviews-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 50px; flex-wrap: wrap; gap: 20px; }
+    .overall-rating { text-align: right; }
+    .big-rating { font-family: var(--font-display); font-size: 72px; color: var(--accent-cyan); line-height: 1; }
+    .stars-row { color: #ffc107; font-size: 20px; margin: 4px 0; letter-spacing: 2px; }
+    .review-count { font-size: 13px; color: var(--text-muted); font-family: var(--font-heading); letter-spacing: 1px; }
+    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .review-card {
+      padding: 28px;
+      border-radius: 12px;
+      border: 1px solid var(--border-glass);
+      background: var(--bg-card);
+      position: relative;
+      transition: all 0.3s;
+    }
+    .review-card:hover { border-color: rgba(0,245,212,0.2); transform: translateY(-4px); }
+    .review-card::before {
+      content: '"';
+      position: absolute;
+      top: 16px; right: 20px;
+      font-family: var(--font-display);
+      font-size: 80px;
+      color: rgba(0,245,212,0.08);
+      line-height: 1;
+    }
+    .reviewer-stars { color: #ffc107; font-size: 14px; margin-bottom: 16px; }
+    .review-text { font-size: 15px; color: var(--text-muted); line-height: 1.7; margin-bottom: 20px; }
+    .review-text strong { color: var(--accent-cyan); font-style: normal; }
+    .reviewer-name { font-family: var(--font-heading); font-size: 15px; font-weight: 700; color: var(--text-primary); display: flex; align-items: center; gap: 8px; }
+    .reviewer-avatar {
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent-cyan), var(--accent-mid));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-size: 16px;
+      color: var(--bg-deep);
+    }
+    .social-links { display: flex; gap: 16px; margin-top: 50px; justify-content: center; }
+    .social-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 24px;
+      border-radius: 8px;
+      border: 1px solid var(--border-glass);
+      background: var(--bg-card);
+      font-family: var(--font-heading);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      transition: all 0.25s;
+    }
+    .social-link:hover { border-color: var(--accent-cyan); color: var(--accent-cyan); transform: translateY(-2px); }
+    .social-link span { font-size: 20px; }
+
+    /* ===================== CONTACT SECTION ===================== */
+    #contact { background: var(--bg-dark); }
+    .contact-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    .contact-info { margin-top: 30px; }
+    .contact-block { margin-bottom: 28px; }
+    .contact-block-label { font-family: var(--font-heading); font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 8px; }
+    .contact-block-value { font-size: 16px; color: var(--text-primary); line-height: 1.6; }
+    .contact-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 32px; }
+
+    /* Form */
+    .enquiry-form { margin-top: 30px; }
+    .form-group { margin-bottom: 20px; }
+    .form-group label { display: block; font-family: var(--font-heading); font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 8px; }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      border-radius: 8px;
+      padding: 14px 18px;
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      font-size: 15px;
+      outline: none;
+      transition: border-color 0.25s, box-shadow 0.25s;
+      -webkit-appearance: none;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 0 3px rgba(0,245,212,0.08);
+    }
+    .form-group textarea { resize: vertical; min-height: 110px; }
+    .form-group select { cursor: pointer; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%238892a4' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; }
+    .form-group select option { background: #090d1a; }
+
+    /* ===================== FOOTER ===================== */
+    footer {
+      background: var(--bg-deep);
+      border-top: 1px solid var(--border-glass);
+      padding: 40px 0;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .footer-copy { font-size: 13px; color: var(--text-muted); }
+    .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+    .footer-links a { font-family: var(--font-heading); font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-muted); transition: color 0.2s; }
+    .footer-links a:hover { color: var(--accent-cyan); }
+    .footer-social { display: flex; gap: 16px; }
+    .footer-social a { color: var(--text-muted); transition: color 0.2s; font-size: 20px; }
+    .footer-social a:hover { color: var(--accent-cyan); }
+
+    /* ===================== DIVIDERS ===================== */
+    .angled-divider {
+      position: absolute;
+      bottom: -1px; left: 0; right: 0;
+      height: 60px;
+      overflow: hidden;
+    }
+    .angled-divider svg { display: block; }
+
+    /* ===================== ANIMATIONS ===================== */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate { animation: fadeInUp 0.7s ease forwards; opacity: 0; }
+    .delay-1 { animation-delay: 0.1s; }
+    .delay-2 { animation-delay: 0.2s; }
+    .delay-3 { animation-delay: 0.3s; }
+    .delay-4 { animation-delay: 0.4s; }
+    .delay-5 { animation-delay: 0.5s; }
+    .delay-6 { animation-delay: 0.6s; }
+
+    /* ===================== RESPONSIVE ===================== */
+    @media (max-width: 1024px) {
+      .prog-card.col-4, .prog-card.col-6, .prog-card.col-8 { grid-column: span 6; }
+      .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 900px) {
+      nav { display: none; }
+      .hamburger { display: flex; }
+      .hero-inner { grid-template-columns: 1fr; }
+      .hero-visual { display: none; }
+      .about-inner { grid-template-columns: 1fr; gap: 40px; }
+      .facilities-inner { grid-template-columns: 1fr; gap: 40px; }
+      .timings-inner { grid-template-columns: 1fr; gap: 40px; }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .contact-inner { grid-template-columns: 1fr; gap: 40px; }
+      .online-features { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+      .gallery-item.wide { grid-column: span 2; }
+      .gallery-item.tall { grid-row: span 1; }
+    }
+    @media (max-width: 640px) {
+      .prog-card.col-4, .prog-card.col-6, .prog-card.col-8 { grid-column: span 12; }
+      .programs-grid { display: flex; flex-direction: column; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
+      .reviews-header { flex-direction: column; align-items: flex-start; }
+      .overall-rating { text-align: left; }
+      .footer-inner { flex-direction: column; align-items: flex-start; }
+      .hero-pills { gap: 8px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== HEADER / NAVBAR ===================== -->
+<header id="site-header">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#home" class="logo">
+        PUMPING POWER<span> GYM</span>
+        <small>Established 1994 · Rudrapur</small>
+      </a>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#programs">Programs</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#online">Online</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="tel:09760340979" class="btn btn-primary">📞 Call Now</a>
+        <div class="hamburger" onclick="toggleMobileNav()">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <span class="mobile-nav-close" onclick="toggleMobileNav()">✕</span>
+  <a href="#home" onclick="toggleMobileNav()">Home</a>
+  <a href="#programs" onclick="toggleMobileNav()">Programs</a>
+  <a href="#facilities" onclick="toggleMobileNav()">Facilities</a>
+  <a href="#online" onclick="toggleMobileNav()">Online</a>
+  <a href="#reviews" onclick="toggleMobileNav()">Reviews</a>
+  <a href="#contact" onclick="toggleMobileNav()">Contact</a>
+  <a href="tel:09760340979" class="btn btn-primary" onclick="toggleMobileNav()">📞 Call Now</a>
+</div>
+
+<main>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section id="home">
+    <div class="hero-bg-mesh"></div>
+    <div class="hero-grid-overlay"></div>
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="hero-pills animate delay-1">
+            <span class="pill pill-cyan">⭐ 4.8 Rating</span>
+            <span class="pill pill-orange">Since 1994</span>
+            <span class="pill pill-white">📍 Awas Vikas, Rudrapur</span>
+          </div>
+          <h1 class="hero-headline animate delay-2">
+            POWER UP<br>
+            YOUR <span class="outline-text">FITNESS</span><br>
+            SINCE 1994
+          </h1>
+          <p class="hero-sub animate delay-3">
+            Rudrapur's most iconic gym. Rated <strong>4.8★</strong> by 36+ members in Awas Vikas — featuring modern machines, spacious infrastructure, and elite personal training.
+          </p>
+          <ul class="hero-bullets animate delay-4">
+            <li>Modern machines &amp; bigger infrastructure</li>
+            <li>Cardio, CrossFit, iron weights &amp; aerobics</li>
+            <li>Café, personal training &amp; online classes</li>
+          </ul>
+          <div class="hero-btns animate delay-5">
+            <a href="tel:09760340979" class="btn btn-primary">📞 Call Now</a>
+            <a href="https://maps.google.com" target="_blank" class="btn btn-outline">🗺️ Get Directions</a>
+          </div>
+        </div>
+        <div class="hero-visual animate delay-3">
+          <div class="gym-photo-card">
+            <div class="gym-photo-placeholder">
+              <span class="gym-icon">🏋️</span>
+              <p>Pumping Power Gym · Photo</p>
+            </div>
+            <div class="photo-badge">
+              <div class="rating">4.8★</div>
+              <small>36+ REVIEWS</small>
+            </div>
+          </div>
+          <div class="floating-card">
+            <p>1994</p>
+            <small>EST. YEAR</small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT SECTION ===================== -->
+  <section id="about">
+    <div class="container">
+      <div class="about-inner">
+        <div class="about-text">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-heading">Why <span>Pumping Power</span> Gym 1994?</h2>
+          <p>Founded in 1994, Pumping Power Gym has been the heartbeat of fitness in Rudrapur for over three decades. What started as a passion for strength has grown into <strong>Awas Vikas's most trusted fitness destination</strong>.</p>
+          <p>We are more than a gym — we're a <strong>community built on sweat, discipline, and results</strong>. Whether you want to lose weight, build muscle, or simply get healthier, we have the tools and trainers to get you there.</p>
+          <div class="about-address">
+            <p><strong>📍 Our Location</strong><br>
+            NH-87, Above Bikaner Sweets<br>
+            Near Pal Ford, Awas Vikas<br>
+            Rudrapur, Uttarakhand 263153</p>
+          </div>
+        </div>
+        <div class="differentiators">
+          <span class="section-label">What Makes Us Different</span>
+          <div class="diff-item">
+            <div class="diff-icon">🏗️</div>
+            <div>
+              <div class="diff-title">Bigger, Spacious Infrastructure</div>
+              <div class="diff-desc">Train freely without cramped quarters — we built our floor for serious athletes.</div>
+            </div>
+          </div>
+          <div class="diff-item">
+            <div class="diff-icon">🫀</div>
+            <div>
+              <div class="diff-title">Dedicated Cardio Trainer</div>
+              <div class="diff-desc">A specialist trainer for fat loss and cardiovascular fitness — rare in Rudrapur.</div>
+            </div>
+          </div>
+          <div class="diff-item">
+            <div class="diff-icon">💰</div>
+            <div>
+              <div class="diff-title">Reasonable Pricing, Premium Experience</div>
+              <div class="diff-desc">Best equipment in the city at prices that respect your wallet.</div>
+            </div>
+          </div>
+          <div class="diff-item">
+            <div class="diff-icon">🤝</div>
+            <div>
+              <div class="diff-title">Supportive Community &amp; Trainers</div>
+              <div class="diff-desc">Owners and trainers who genuinely care about your progress and wellbeing.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROGRAMS SECTION ===================== -->
+  <section id="programs">
+    <div class="container">
+      <span class="section-label">What We Offer</span>
+      <h2 class="section-heading">Training <span>Programs</span></h2>
+      <p style="color:var(--text-muted); max-width:550px; margin-top:10px;">Choose your path. Our expert trainers guide you across every discipline — from raw strength to functional fitness.</p>
+
+      <div class="programs-grid">
+        <div class="prog-card col-6 featured">
+          <span class="prog-icon">🏋️</span>
+          <div class="prog-title">Strength &amp; Iron Weights</div>
+          <div class="prog-desc">Heavy iron. Real results. Build raw power with a full range of free weights and machines designed for progressive overload.</div>
+          <span class="prog-tag">Strength Training</span>
+        </div>
+        <div class="prog-card col-6 featured-orange">
+          <span class="prog-icon">🫀</span>
+          <div class="prog-title">Cardio &amp; Fat Loss</div>
+          <div class="prog-desc">Burn fat with a dedicated cardio trainer — a rare advantage that separates us from every other gym in Rudrapur. Modern cardio equipment included.</div>
+          <span class="prog-tag orange">Dedicated Trainer</span>
+        </div>
+        <div class="prog-card col-4">
+          <span class="prog-icon">⚡</span>
+          <div class="prog-title">CrossFit &amp; Functional</div>
+          <div class="prog-desc">High-intensity functional movements that build total-body athleticism and conditioning.</div>
+          <span class="prog-tag">CrossFit</span>
+        </div>
+        <div class="prog-card col-4">
+          <span class="prog-icon">💃</span>
+          <div class="prog-title">Aerobics &amp; Group Workouts</div>
+          <div class="prog-desc">Energetic group sessions that make fitness fun. Perfect for motivation and community.</div>
+          <span class="prog-tag">Group Session</span>
+        </div>
+        <div class="prog-card col-4">
+          <span class="prog-icon">🎯</span>
+          <div class="prog-title">Personal Training</div>
+          <div class="prog-desc">One-on-one attention. Customised plans. Faster results. Your trainer, your journey.</div>
+          <span class="prog-tag">1:1 Sessions</span>
+        </div>
+        <div class="prog-card col-12 featured">
+          <span class="prog-icon">💻</span>
+          <div class="prog-title">Online Classes &amp; Remote Coaching</div>
+          <div class="prog-desc">Can't make it to the gym? Train from anywhere with our live-guided online sessions. Perfect for busy professionals, outstation members, or anyone who wants Pumping Power's training without being in Rudrapur.</div>
+          <span class="prog-tag">Remote Access</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FACILITIES SECTION ===================== -->
+  <section id="facilities">
+    <div class="container">
+      <div class="facilities-inner">
+        <div>
+          <span class="section-label">Infrastructure</span>
+          <h2 class="section-heading">Facilities &amp; <span>Experience</span></h2>
+          <div class="facility-list">
+            <div class="facility-item">
+              <div class="facility-icon">⚙️</div>
+              <div class="facility-text"><strong>Modern Machines &amp; Equipment</strong><span>Best equipment in Rudrapur city at a very reasonable price</span></div>
+            </div>
+            <div class="facility-item">
+              <div class="facility-icon">🏛️</div>
+              <div class="facility-text"><strong>Bigger, Spacious Infrastructure</strong><span>A floor designed for movement, comfort, and peak performance</span></div>
+            </div>
+            <div class="facility-item">
+              <div class="facility-icon">☕</div>
+              <div class="facility-text"><strong>Café Corner</strong><span>Pre/post-workout refreshments to fuel and recover right</span></div>
+            </div>
+            <div class="facility-item">
+              <div class="facility-icon">🧹</div>
+              <div class="facility-text"><strong>Clean &amp; Comfortable Environment</strong><span>A space you'll want to come back to, every single day</span></div>
+            </div>
+            <div class="facility-item">
+              <div class="facility-icon">🌙</div>
+              <div class="facility-text"><strong>Flexible Evening Timings</strong><span>Opens 5 PM daily — perfect for working professionals. Peak hours around 7 PM.</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="facilities-visual">
+          <div class="facility-collage">
+            <div class="collage-img" style="grid-row: span 2;">
+              <span>🏋️</span>
+              <p>Weight Floor</p>
+            </div>
+            <div class="collage-img">
+              <span>🏃</span>
+              <p>Cardio Zone</p>
+            </div>
+            <div class="collage-img">
+              <span>☕</span>
+              <p>Café Corner</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TIMINGS SECTION ===================== -->
+  <section id="timings">
+    <div class="container">
+      <div class="timings-inner">
+        <div>
+          <span class="section-label">Visit Planning</span>
+          <h2 class="section-heading">Timings &amp; <span>Peak Hours</span></h2>
+          <div class="timing-card">
+            <div class="timing-row highlight">
+              <span class="day">Monday – Sunday</span>
+              <span class="time">5 PM – Late</span>
+            </div>
+            <div class="timing-row">
+              <span class="day">Peak Hour</span>
+              <span class="time">7 PM 🔥</span>
+            </div>
+            <div class="timing-row">
+              <span class="day">Status</span>
+              <span class="time" style="color:var(--accent-orange)">Opens 5 PM</span>
+            </div>
+          </div>
+          <div class="peak-chart">
+            <h4>Evening Crowd Chart</h4>
+            <div class="bars">
+              <div class="bar-wrap"><div class="bar" style="height:30%"></div><span class="bar-label">5PM</span></div>
+              <div class="bar-wrap"><div class="bar" style="height:55%"></div><span class="bar-label">6PM</span></div>
+              <div class="bar-wrap"><div class="bar active" style="height:100%"></div><span class="bar-label">7PM</span></div>
+              <div class="bar-wrap"><div class="bar" style="height:80%"></div><span class="bar-label">8PM</span></div>
+              <div class="bar-wrap"><div class="bar" style="height:50%"></div><span class="bar-label">9PM</span></div>
+              <div class="bar-wrap"><div class="bar" style="height:25%"></div><span class="bar-label">10PM</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="timing-stats">
+          <div class="stat-card">
+            <div class="stat-label">Typical Visit Duration</div>
+            <div class="stat-value">45min – 2hr</div>
+            <div class="stat-sub">Most members train 60–90 minutes</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Peak Time</div>
+            <div class="stat-value">7 PM 🔥</div>
+            <div class="stat-sub">Usually as busy as it gets — great energy</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Best Time to Avoid Crowds</div>
+            <div class="stat-value">5 – 6 PM</div>
+            <div class="stat-sub">Early bird training with more floor space</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ONLINE CLASSES SECTION ===================== -->
+  <section id="online">
+    <div class="container">
+      <div class="online-inner">
+        <span class="section-label" style="text-align:center; display:block;">Remote Training</span>
+        <span class="online-icon">💻</span>
+        <h2 class="section-heading">Train From <span>Anywhere</span></h2>
+        <p style="color:var(--text-muted); font-size:17px; margin-top:16px;">Pumping Power's expertise — now available wherever you are. Our online classes bring professional coaching directly to you.</p>
+        <div class="online-features">
+          <div class="online-feat">
+            <span>📡</span>
+            <p>Live &amp; Guided Workout Sessions</p>
+          </div>
+          <div class="online-feat">
+            <span>📋</span>
+            <p>Personalised Training Plans</p>
+          </div>
+          <div class="online-feat">
+            <span>🎯</span>
+            <p>Ideal for Busy Professionals</p>
+          </div>
+          <div class="online-feat">
+            <span>🌏</span>
+            <p>Train from Outside Rudrapur</p>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-primary" style="font-size:17px; padding:16px 40px;">Enquire About Online Classes →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY SECTION ===================== -->
+  <section id="gallery">
+    <div class="container">
+      <span class="section-label">Visual Tour</span>
+      <h2 class="section-heading">Inside <span>Pumping Power</span> Gym</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item tall"><span>🏋️</span><p>Iron Weights</p><div class="gallery-overlay"><span>🔍</span></div></div>
+        <div class="gallery-item"><span>🏃</span><p>Cardio Zone</p><div class="gallery-overlay"><span>🔍</span></div></div>
+        <div class="gallery-item"><span>⚡</span><p>CrossFit Area</p><div class="gallery-overlay"><span>🔍</span></div></div>
+        <div class="gallery-item"><span>💪</span><p>Free Weights</p><div class="gallery-overlay"><span>🔍</span></div></div>
+        <div class="gallery-item wide"><span>☕</span><p>Café Corner</p><div class="gallery-overlay"><span>🔍</span></div></div>
+        <div class="gallery-item"><span>🤸</span><p>Aerobics Floor</p><div class="gallery-overlay"><span>🔍</span></div></div>
+        <div class="gallery-item"><span>🎯</span><p>Training Zone</p><div class="gallery-overlay"><span>🔍</span></div></div>
+      </div>
+      <p class="gallery-caption">14+ photos available on our <a href="#">Instagram</a> and <a href="#">Facebook</a> profiles.</p>
+    </div>
+  </section>
+
+  <!-- ===================== REVIEWS SECTION ===================== -->
+  <section id="reviews">
+    <div class="container">
+      <div class="reviews-header">
+        <div>
+          <span class="section-label">Social Proof</span>
+          <h2 class="section-heading">What Our <span>Members</span> Say</h2>
+        </div>
+        <div class="overall-rating">
+          <div class="big-rating">4.8</div>
+          <div class="stars-row">★★★★★</div>
+          <div class="review-count">Based on 36+ reviews</div>
+        </div>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="reviewer-stars">★★★★★</div>
+          <p class="review-text">"... equipment, <strong>best in Rudrapur city at a very reasonable price</strong>. Highly recommended, Do give it a try. There is a <strong>separate trainer for Cardio</strong> in case you wanna lose weight."</p>
+          <div class="reviewer-name">
+            <div class="reviewer-avatar">S</div>
+            Saurav Choudhary
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="reviewer-stars">★★★★★</div>
+          <p class="review-text">"Very Good Experience And Workout 💪"</p>
+          <div class="reviewer-name">
+            <div class="reviewer-avatar">I</div>
+            Inderjeet Singh
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="reviewer-stars">★★★★★</div>
+          <p class="review-text">"Very good Gym, <strong>owners and trainers are good</strong>."</p>
+          <div class="reviewer-name">
+            <div class="reviewer-avatar">M</div>
+            Manish Shukla
+          </div>
+        </div>
+      </div>
+      <div class="social-links">
+        <a href="#" class="social-link"><span>📘</span> Facebook</a>
+        <a href="#" class="social-link"><span>📷</span> Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT SECTION ===================== -->
+  <section id="contact">
+    <div class="container">
+      <div style="margin-bottom:20px;">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-heading">Find Us in <span>Awas Vikas</span></h2>
+      </div>
+      <div class="contact-inner">
+        <div>
+          <div class="contact-info">
+            <div class="contact-block">
+              <div class="contact-block-label">Address</div>
+              <div class="contact-block-value">NH-87, Above Bikaner Sweets<br>Near Pal Ford, Awas Vikas<br>Rudrapur, Uttarakhand 263153</div>
+            </div>
+            <div class="contact-block">
+              <div class="contact-block-label">Areas Served</div>
+              <div class="contact-block-value">Awas Vikas, Rudrapur</div>
+            </div>
+            <div class="contact-block">
+              <div class="contact-block-label">Phone</div>
+              <div class="contact-block-value"><a href="tel:09760340979" style="color:var(--accent-cyan);">097603 40979</a></div>
+            </div>
+            <div class="contact-block">
+              <div class="contact-block-label">Opening Hours</div>
+              <div class="contact-block-value">Daily from <strong style="color:var(--accent-cyan);">5 PM</strong> · Peak: 7 PM</div>
+            </div>
+            <div class="contact-actions">
+              <a href="tel:09760340979" class="btn btn-primary">📞 Call Now</a>
+              <a href="https://maps.google.com" target="_blank" class="btn btn-outline">🗺️ Get Directions</a>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="enquiry-form glass-card" style="padding:36px;">
+            <h3 style="font-family:var(--font-display); font-size:28px; margin-bottom:24px; color:var(--text-primary);">SEND AN ENQUIRY</h3>
+            <form onsubmit="handleForm(event)">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+91 98765 43210" required />
+              </div>
+              <div class="form-group">
+                <label for="time">Preferred Time Slot</label>
+                <select id="time">
+                  <option value="">Select a time slot</option>
+                  <option>5 PM – 6 PM (Early Evening)</option>
+                  <option>6 PM – 7 PM (Pre-Peak)</option>
+                  <option>7 PM – 8 PM (Peak Hour)</option>
+                  <option>8 PM – 9 PM (Post-Peak)</option>
+                  <option>Online Classes</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="goal">Your Fitness Goal / Message</label>
+                <textarea id="goal" placeholder="E.g. I want to lose weight, build muscle, join CrossFit..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-orange" style="width:100%; justify-content:center;">Submit Enquiry →</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-copy">
+        © Pumping Power Gym 1994, Rudrapur – All Rights Reserved.<br>
+        <span style="font-size:11px; color:#444c5e;">NH-87, Awas Vikas, Rudrapur, Uttarakhand 263153</span>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#programs">Programs</a>
+        <a href="#online">Online</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="#" title="Facebook">📘</a>
+        <a href="#" title="Instagram">📷</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Navbar scroll effect
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // Mobile nav toggle
+  function toggleMobileNav() {
+    document.getElementById('mobileNav').classList.toggle('open');
+  }
+
+  // Simple form handler
+  function handleForm(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('button[type=submit]');
+    btn.textContent = '✅ Enquiry Submitted!';
+    btn.style.background = '#00f5d4';
+    btn.style.color = '#050810';
+    setTimeout(() => {
+      btn.textContent = 'Submit Enquiry →';
+      btn.style.background = '';
+      btn.style.color = '';
+      e.target.reset();
+    }, 3000);
+  }
+
+  // Intersection Observer for animations
+  const animEls = document.querySelectorAll('.diff-item, .prog-card, .facility-item, .review-card, .gallery-item');
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.animation = 'fadeInUp 0.6s ease forwards';
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  animEls.forEach(el => {
+    el.style.opacity = '0';
+    obs.observe(el);
+  });
+</script>
+</body>
+</html>
